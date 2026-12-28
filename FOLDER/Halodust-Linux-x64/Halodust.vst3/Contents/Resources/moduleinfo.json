@@ -1,0 +1,48 @@
+{
+  "Name": "Halodust",
+  "Version": "0.1.0",
+  "Factory Info": {
+    "Vendor": "Halodust Audio",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB486C647448647374",
+      "Category": "Audio Module Class",
+      "Name": "Halodust",
+      "Vendor": "Halodust Audio",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD486C647448647374",
+      "Category": "Component Controller Class",
+      "Name": "Halodust",
+      "Vendor": "Halodust Audio",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
